@@ -72,7 +72,7 @@ function register (query,response) {
 
 	//使用async第三方库进行同步操作
 	/**
-	*逻辑为：
+	* 逻辑为：
 	* 先进行查询操作，如果用户名已经存在，那么发送给插入操作的值为notContinue
 	* 那么插入操作不执行
 	* 如果用户名不存在，那个进行发送给插入操作的值为Continue，进行插入操作
